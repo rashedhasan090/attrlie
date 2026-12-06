@@ -1,0 +1,14 @@
+attrlie: 13 files, 11 rules from .gitattributes, docs/.gitattributes
+ERROR LFS_NOT_POINTER  assets/cover.psd  resolves to filter=lfs (.gitattributes:6) but is committed as a regular 13-byte blob, not an LFS pointer
+ERROR TEXT_ON_BINARY   assets/table.dat  contains NUL bytes but is forced to text by .gitattributes:12; line-ending conversion can corrupt it
+WARN  BAD_VALUE        .gitattributes:10  eol=native is not valid (use lf or crlf); git ignores it
+WARN  UNKNOWN_ATTR     .gitattributes:11  'lingusit-documentation' is not an attribute git or common tools read; did you mean 'linguist-documentation'?
+WARN  SHADOWED         .gitattributes:3  'text' on '*.sh' never takes effect; overridden by .gitattributes:13 for all 1 matched file(s)
+WARN  CASE_MISS        .gitattributes:5  '*.PNG' matches nothing, but would match 1 file(s) ignoring case (e.g. assets/logo.png); git matches case-sensitively
+WARN  DIR_PATTERN      .gitattributes:8  'vendor/' matches a directory, and attributes never apply recursively; use 'vendor/**'
+WARN  NEGATIVE_PATTERN .gitattributes:9  negative pattern '!*.md' is not supported in gitattributes; git ignores the whole line
+WARN  CRLF_IN_INDEX    build.bat  is stored with CRLF although .gitattributes:4 normalizes it; it will show as modified after checkout until 'git add --renormalize .'
+WARN  MACRO_IGNORED    docs/.gitattributes:1  macro [attr]doc is defined outside the top-level .gitattributes; git ignores it
+INFO  LFS_PARTIAL      .gitattributes:6  '*.psd' uses filter=lfs without diff=lfs merge=lfs -text (git lfs track writes all four)
+INFO  DEAD_RULE        .gitattributes:7  '*.bin' matches no tracked file
+2 error(s), 8 warning(s), 2 info
